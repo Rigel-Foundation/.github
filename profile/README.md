@@ -1,5 +1,5 @@
 <div align="center">
-<img src=".\rigel-horizontal-reg.png" width="320" alt="Rigel Foundation logo">
+<img src="..\rigel-horizontal-reg.png" width="320" alt="Rigel Foundation logo">
 # Rigel Foundation
 
 **Think wild. Build bold. Change everything.**
