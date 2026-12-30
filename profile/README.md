@@ -1,6 +1,6 @@
 <div align="center">
 <img src="..\rigel-horizontal-reg.webp" width="320" alt="Rigel Foundation logo">
-# Rigel Foundation
+
 
 **Think wild. Build bold. Change everything.**
 
